@@ -1,0 +1,9 @@
+{
+  "date": "2026-05-29",
+  "framework": "greenfield Next.js App Router",
+  "fontStack": "none existing; introduced next/font Inter + Space Grotesk",
+  "palette": "none existing; introduced OKLCH custom properties",
+  "motion": "none existing; introduced Motion for React",
+  "spacing": "none existing; introduced 4pt semantic token scale",
+  "preserve": []
+}
